@@ -1,0 +1,27 @@
+{
+  "warehouses": [
+    {"code": "LHR-01", "name": "Lahore Central", "location": "Lahore, Pakistan"},
+    {"code": "KHI-01", "name": "Karachi Port Hub", "location": "Karachi, Pakistan"},
+    {"code": "ISB-01", "name": "Islamabad North", "location": "Islamabad, Pakistan"}
+  ],
+  "products": [
+    {"sku": "MOUSE-001", "name": "Wireless Mouse", "description": "2.4GHz optical mouse", "low_stock_threshold": 20},
+    {"sku": "KEYB-001", "name": "Mechanical Keyboard", "description": "Blue switch, full size", "low_stock_threshold": 15},
+    {"sku": "HDMI-002", "name": "HDMI Cable 2m", "description": "High speed HDMI 2.0", "low_stock_threshold": 50},
+    {"sku": "USBC-010", "name": "USB-C Charger 65W", "description": "GaN fast charger", "low_stock_threshold": 25},
+    {"sku": "LAMP-003", "name": "LED Desk Lamp", "description": "Dimmable, USB powered", "low_stock_threshold": 10},
+    {"sku": "BOTL-004", "name": "Steel Water Bottle 750ml", "description": "Insulated", "low_stock_threshold": 30}
+  ],
+  "stock": [
+    {"sku": "MOUSE-001", "warehouse": "LHR-01", "quantity": 120},
+    {"sku": "MOUSE-001", "warehouse": "KHI-01", "quantity": 60},
+    {"sku": "KEYB-001", "warehouse": "LHR-01", "quantity": 40},
+    {"sku": "KEYB-001", "warehouse": "ISB-01", "quantity": 25},
+    {"sku": "HDMI-002", "warehouse": "KHI-01", "quantity": 300},
+    {"sku": "HDMI-002", "warehouse": "LHR-01", "quantity": 45},
+    {"sku": "USBC-010", "warehouse": "LHR-01", "quantity": 80},
+    {"sku": "USBC-010", "warehouse": "ISB-01", "quantity": 18},
+    {"sku": "LAMP-003", "warehouse": "KHI-01", "quantity": 12},
+    {"sku": "BOTL-004", "warehouse": "ISB-01", "quantity": 200}
+  ]
+}
